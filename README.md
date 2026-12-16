@@ -1,8 +1,8 @@
-# late-interaction-scoring
+# Comparing three ways to score query and document pairs
 
-Three ways to score query/document pairs — **bi-encoders**, **cross-encoders**, and
-**ColBERT-style late interaction (MaxSim)** — implemented minimally in numpy so you can see
-exactly how the mechanics and cost profiles differ.
+Compare **bi-encoders**, **cross-encoders** and **ColBERT-style late
+interaction** (MaxSim). The NumPy examples show how each approach
+scores a query against a document and where it spends computation.
 
 Pairwise text scoring sits underneath a huge share of real NLP systems: retrieval and
 reranking for RAG, duplicate detection, semantic search, recommendation. The three paradigms
@@ -29,7 +29,7 @@ point is the scoring machinery, which is exactly what you'd wire a real model in
 references: [ColBERT](https://github.com/stanford-futuredata/ColBERT) and
 [sentence-transformers](https://github.com/UKPLab/sentence-transformers).
 
-## CODE MAP
+## Code map
 
 | File | Responsibility |
 |------|----------------|
@@ -40,21 +40,7 @@ references: [ColBERT](https://github.com/stanford-futuredata/ColBERT) and
 
 ## Data flow
 
-```mermaid
-flowchart TB
-    subgraph offline [Offline indexing]
-        D[Documents] --> P[Pooled vectors<br/>bi-encoder index]
-        D --> T[Token matrices<br/>ColBERT index]
-    end
-    subgraph query [Query time]
-        Q[Query] --> QV[Pooled query vector] -->|cosine| P
-        Q --> QT[Query token matrix] -->|MaxSim| T
-        Q --> J[Joint pass per pair<br/>cross-encoder] --- D
-    end
-    P --> R[Ranking]
-    T --> R
-    J --> R
-```
+![Comparing three ways to score query and document pairs workflow from Query to Ranking](docs/architecture.svg)
 
 ## Run
 

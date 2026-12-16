@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="743" height="805" viewBox="0 0 743 805" role="img" aria-labelledby="title description">
+  <title id="title">Comparing three ways to score query and document pairs workflow from Query to Ranking</title>
+  <desc id="description">Documents → Pooled vectors bi-encoder index. Documents → Token matrices ColBERT index. Query → Pooled query vector. Pooled query vector → Pooled vectors bi-encoder index (cosine). Query → Query token matrix. Query token matrix → Token matrices ColBERT index (MaxSim). Query → Joint pass per pair cross-encoder. Joint pass per pair cross-encoder — Documents. Pooled vectors bi-encoder index → Ranking. Token matrices ColBERT index → Ranking. Joint pass per pair cross-encoder → Ranking.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+    <g id="i-chip" class="glyph"><rect x="9" y="9" width="30" height="30" rx="5"/><path d="M17 17h14v14H17ZM17 3v6m14-6v6m-14 30v6m14-6v6M3 17h6m-6 14h6m30-14h6m-6 14h6"/></g>
+    <g id="i-db" class="glyph"><ellipse cx="24" cy="10" rx="17" ry="6"/><path d="M7 10v28c0 8 34 8 34 0V10M7 24c0 8 34 8 34 0"/></g>
+    <g id="i-file" class="glyph"><path d="M4 10h16l5 6h19v25H4ZM4 22h40M12 31h13"/></g>
+    <g id="i-grid" class="glyph"><rect x="5" y="5" width="38" height="38" rx="5"/><path d="M5 17h38M5 30h38M18 5v38m13-38v38"/></g>
+    <g id="i-search" class="glyph"><circle cx="20" cy="20" r="15"/><path d="M31 31l13 13M13 21l4 4 10-11"/></g>
+  </defs>
+  <rect x="1" y="1" width="741" height="803" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <rect class="panel" x="8" y="8" width="543" height="363.99" rx="17"/>
+    <rect class="panel" x="144" y="379.99" width="499" height="273" rx="17"/>
+    <g class="gray"><path d="M528.19,510.21 C526.1,520.37 523.76,531.8 521.49,542.87" class="edge-bg"/><path d="M528.19,510.21 C526.1,520.37 523.76,531.8 521.49,542.87" class="edge"/><polygon class="arrow" points="525.07,543.35 519.47,552.72 518,541.91"/></g>
+    <g class="gray"><path d="M458.85,510.36 C429.98,523.01 396.71,537.59 366.1,551" class="edge-bg"/><path d="M458.85,510.36 C429.98,523.01 396.71,537.59 366.1,551" class="edge"/><polygon class="arrow" points="367.66,554.26 356.78,555.09 364.76,547.65"/></g>
+    <g class="gray"><path d="M263.24,138.42 C259.27,172.44 258.59,225.15 284,261 287.5,265.94 291.55,270.45 296,274.58" class="edge-bg"/><path d="M263.24,138.42 C259.27,172.44 258.59,225.15 284,261 287.5,265.94 291.55,270.45 296,274.58" class="edge"/><polygon class="arrow" points="298.24,271.75 303.97,281.03 293.7,277.35"/></g>
+    <g class="gray"><path d="M371.05,352.2 C364.49,360.59 358.55,370.06 355,379.99 335.55,434.4 325.37,460.39 355,509.99 364.3,525.56 377.59,538.42 392.55,548.98" class="edge-bg"/><path d="M371.05,352.2 C364.49,360.59 358.55,370.06 355,379.99 335.55,434.4 325.37,460.39 355,509.99 364.3,525.56 377.59,538.42 392.55,548.98" class="edge"/><polygon class="arrow" points="394.31,545.83 400.97,554.47 390.37,551.87"/></g>
+    <g class="gray"><path d="M250.56,138.12 C230.62,173.95 198.69,231.32 176.38,271.4" class="edge-bg"/><path d="M250.56,138.12 C230.62,173.95 198.69,231.32 176.38,271.4" class="edge"/><polygon class="arrow" points="179.58,273.07 171.42,280.31 173.28,269.56"/></g>
+    <g class="gray"><path d="M165.23,352.44 C185.54,400.18 222.99,488.21 246.64,543.79" class="edge-bg"/><path d="M165.23,352.44 C185.54,400.18 222.99,488.21 246.64,543.79" class="edge"/><polygon class="arrow" points="249.94,542.33 250.65,553.22 243.3,545.15"/></g>
+    <g class="gray"><path d="M310.16,138.21 C324.58,149.84 341.05,163.13 356.55,175.64" class="edge-bg"/><path d="M310.16,138.21 C324.58,149.84 341.05,163.13 356.55,175.64" class="edge"/><polygon class="arrow" points="358.81,172.83 364.57,182.11 354.29,178.44"/></g>
+    <g class="gray"><path d="M511.45,261.42 C519.49,267.85 526.58,275.32 532,284 562.03,332.1 553.28,401.16 544.16,441.72" class="edge-bg"/><path d="M511.45,261.42 C519.49,267.85 526.58,275.32 532,284 562.03,332.1 553.28,401.16 544.16,441.72" class="edge"/></g>
+    <g class="gray"><path d="M511,633.26 C511,645.04 511,658.23 511,670.62" class="edge-bg"/><path d="M511,633.26 C511,645.04 511,658.23 511,670.62" class="edge"/><polygon class="arrow" points="514.61,670.44 511,680.74 507.4,670.44"/></g>
+    <g class="gray"><path d="M342.56,633.42 C370.88,647.64 403.21,663.88 431.93,678.29" class="edge-bg"/><path d="M342.56,633.42 C370.88,647.64 403.21,663.88 431.93,678.29" class="edge"/><polygon class="arrow" points="433.31,674.95 440.9,682.8 430.08,681.4"/></g>
+    <g class="gray"><path d="M521.46,261.36 C572.67,285.9 627.41,324.02 649,379.99 692.67,493.2 714,550.54 649,652.99 637.02,671.89 617.91,685.39 597.69,695" class="edge-bg"/><path d="M521.46,261.36 C572.67,285.9 627.41,324.02 649,379.99 692.67,493.2 714,550.54 649,652.99 637.02,671.89 617.91,685.39 597.69,695" class="edge"/><polygon class="arrow" points="599.16,698.29 588.27,699.07 596.3,691.67"/></g>
+    <rect fill="var(--cluster)" x="311.5" y="383.99" width="164" height="34" rx="8"/><text x="393.5" y="406.59" class="head">Offline indexing</text>
+    <rect fill="var(--cluster)" x="217.5" y="12" width="124" height="34" rx="8"/><text x="279.5" y="34.6" class="head">Query time</text>
+    <g class="blue"><rect class="node" x="447.5" y="441.99" width="175" height="68" rx="14"/><circle class="well" cx="478.5" cy="475.99" r="20"/><use xlink:href="#i-file" transform="translate(465.3,462.79) scale(.55)"/><text x="556" y="481.99" class="main">Documents</text></g>
+    <g class="green"><rect class="node" x="399" y="556.99" width="224" height="76" rx="14"/><circle class="well" cx="430" cy="594.99" r="20"/><use xlink:href="#i-grid" transform="translate(416.8,581.79) scale(.55)"/><text x="532" y="589.49" class="main">Pooled vectors</text><text x="532" y="612.49" class="sub">bi-encoder index</text></g>
+    <g class="green"><rect class="node" x="164" y="556.99" width="208" height="76" rx="14"/><circle class="well" cx="195" cy="594.99" r="20"/><use xlink:href="#i-db" transform="translate(181.8,581.79) scale(.55)"/><text x="289" y="589.49" class="main">Token matrices</text><text x="289" y="612.49" class="sub">ColBERT index</text></g>
+    <g class="ink"><rect class="node" x="196" y="69.99" width="146" height="68" rx="14"/><circle class="well" cx="227" cy="103.99" r="20"/><use xlink:href="#i-search" transform="translate(213.8,90.79) scale(.55)"/><text x="290" y="109.99" class="main">Query</text></g>
+    <g class="blue"><rect class="node" x="279" y="283.99" width="252" height="68" rx="14"/><circle class="well" cx="310" cy="317.99" r="20"/><use xlink:href="#i-search" transform="translate(296.8,304.79) scale(.55)"/><text x="426" y="323.99" class="main">Pooled query vector</text></g>
+    <g class="blue"><rect class="node" x="28.5" y="283.99" width="245" height="68" rx="14"/><circle class="well" cx="59.5" cy="317.99" r="20"/><use xlink:href="#i-search" transform="translate(46.3,304.79) scale(.55)"/><text x="172" y="323.99" class="main">Query token matrix</text></g>
+    <g class="violet"><rect class="node" x="297" y="184.99" width="234" height="76" rx="14"/><circle class="well" cx="328" cy="222.99" r="20"/><use xlink:href="#i-chip" transform="translate(314.8,209.79) scale(.55)"/><text x="435" y="217.49" class="main">Joint pass per pair</text><text x="435" y="240.49" class="sub">cross-encoder</text></g>
+    <g class="ink"><rect class="node" x="437.5" y="684.99" width="147" height="68" rx="14"/><circle class="well" cx="468.5" cy="718.99" r="20"/><use xlink:href="#i-check" transform="translate(455.3,705.79) scale(.55)"/><text x="532" y="724.99" class="main">Ranking</text></g>
+    <g class="gray"><rect class="pill" x="359" y="460.99" width="71" height="30" rx="10"/><text x="394.5" y="481.59" class="badge">cosine</text></g>
+    <g class="gray"><rect class="pill" x="236.15" y="460.99" width="84" height="30" rx="10"/><text x="278.15" y="481.59" class="badge">MaxSim</text></g>
+  </g>
+</svg>
